@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Pixiepedia - Anime Streaming App</title>
+    <base href="$FLUTTER_BASE_HREF">
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="Stream thousands of anime series and movies on Pixiepedia, your ultimate destination for all things anime. Dive into captivating stories, explore new worlds, and unleash your inner otaku. Start your anime adventure now! Indulge in the delightful adventures of shows like One Piece, Death Note, Naruto: Shippuden, Spy X Family, Hunter x Hunter, One Punch Man, Demon Slayer Movie: Mugen Train, Boruto: Naruto Next Generations, Chainsaw Man, Jujutsu Kaisen, My Hero Academia, Demon Slayer: Kimetsu no Yaiba, Attack on Titan, Black Clover and many others!">
+    <meta name="keywords" content="Anime, Pixiepedia, Streaming, Free Movie Download, Zoro, AniWatch, GoGoAnime, KissAnime, AnimeHeaven, One Piece, Demon Slayer, Death Note, My Hero Academia, Naruto, Chainsaw Man, Spy X Family, Hunter x Hunter, One Punch Man">
+    <meta name="author" content="Pixiepedia">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    <link rel="icon" type="image/png" href="favicon.png"/>
+    <link rel="manifest" href="manifest.json">   
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="Pixiepedia">
+    <script>
+      var serviceWorkerVersion = null;
+    </script>
+    <script src="flutter.js" defer></script>
+    <script defer src="main.dart.js" type="application/javascript"></script>
+  </head>
+<body>
+  <script>
+    window.addEventListener('load', function(ev) {
+      // Download main.dart.js
+      _flutter.loader.loadEntrypoint({
+        serviceWorker: {
+          serviceWorkerVersion: serviceWorkerVersion,
+        },
+        onEntrypointLoaded: function(engineInitializer) {
+          engineInitializer.initializeEngine().then(function(appRunner) {
+            appRunner.runApp();
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

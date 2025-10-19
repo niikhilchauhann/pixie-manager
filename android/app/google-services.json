@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "628028450713",
+    "project_id": "edco-pixiepedia",
+    "storage_bucket": "edco-pixiepedia.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628028450713:android:c08bb82b54f802ab18d508",
+        "android_client_info": {
+          "package_name": "com.pixiepedia.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "628028450713-40i3ub378fbkcntnq79uj858ndk2vuh6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCmnBxa-SRNNFfCQRIGh3BNVhIr_3bdrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "628028450713-40i3ub378fbkcntnq79uj858ndk2vuh6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "628028450713-g35q2odajsun46hlactnoibrni7klckm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pixiepedia.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
